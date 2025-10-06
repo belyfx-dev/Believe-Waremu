@@ -1,0 +1,5 @@
+{
+  "name": "Traders Log",
+  "description": "A mobile-friendly trading journal to help forex traders record and analyze their trades daily, weekly, and monthly, with AI-powered feedback from Gemini.",
+  "requestFramePermissions": []
+}
